@@ -1,6 +1,6 @@
 # Sarath Chennu
 
-**AI Cloud Platform Engineer** at **Boston Scientific** — designing multi-tenant LLM platforms, resilient cloud infrastructure, and automated MLOps pipelines on AWS.
+**AI Platform Engineer** at **Boston Scientific** — designing multi-tenant LLM platforms, resilient cloud infrastructure, and automated MLOps pipelines on AWS.
 
 ---
 
@@ -34,4 +34,4 @@
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/sarath-chennu) · [Medium](https://medium.com/@sarath.chennu) · [X / Twitter](https://twitter.com/SarathSS009) · [LeetCode](https://leetcode.com/SarathSS009)
+[Website](https://sarathch.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sarath-chennu) · [Medium](https://medium.com/@sarath.chennu) · [X / Twitter](https://twitter.com/SarathSS009) · [LeetCode](https://leetcode.com/SarathSS009)
