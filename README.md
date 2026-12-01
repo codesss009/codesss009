@@ -1,83 +1,37 @@
-<!-- ==========================================================
-     🌩️  S A R A T H   C H E N N U
-     AI Cloud Platform Engineer @ Boston Scientific
-     ========================================================== -->
+# Sarath Chennu
 
-<div align="center">
-
-# 👋 Welcome to My Cloud ☁️  
-<a href="https://github.com/codesss009">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=00C4FF&width=435&lines=This+is+Sarath+Chennu;AI+Platform+Eng+@+Boston+Scientific;Building+Multi-tenant+LLM+Platforms+on+AWS;Optimizing+AI+Infrastructure;Turning+Clouds+into+Intelligence+%F0%9F%A4%96" alt="Typing SVG" />
-</a>
-
-<p align="center">
-    <img src="https://skillicons.dev/icons?i=aws,kubernetes,github,linux,python,java,go,docker,terraform" />
-</p>
+**AI Cloud Platform Engineer** at **Boston Scientific** — designing multi-tenant LLM platforms, resilient cloud infrastructure, and automated MLOps pipelines on AWS.
 
 ---
 
-</div>
+### Focus Areas
 
-## 🧠 About Me
-
-
-👨‍💻 **AI Cloud Platform Engineer** experienced in deploying and maintaining **LLM and RAG ecosystems** across **multi-tenant AWS environments**.  
-⚙️ I specialize in **platform automation**, **infrastructure reliability**, and **MLOps pipelines** that bridge software and AI.  
-🧩 My mission: Make **AI infrastructure as seamless and self-optimizing as the intelligence it supports**.  
-🎯 Currently learning: **AWS**, **MCP**, **Serverless LLM deployment**, **Observability in AI workloads**
+- **Multi-Tenant AI & RAG Infrastructure** — Architecting secure, scalable LLM and retrieval ecosystems across multi-tenant AWS environments.
+- **Platform Automation & Reliability** — Building reproducible infrastructure with Terraform, Kubernetes, and CI/CD to eliminate operational toil.
+- **Agentic Tooling & Observability** — Exploring Model Context Protocol (MCP), serverless LLM serving, and production observability for AI workloads.
 
 ---
 
-## ⚙️ Tech Universe
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4FF,100:ff0080&height=100&section=header" width="100%">
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,python,java,go,linux,docker,kubernetes,terraform,githubactions,vscode" /><br>
-  <img src="https://skillicons.dev/icons?i=spring,postgres,mysql,nginx,flask,fastapi,redis,cloudflare" />
-</p>
+### Selected Projects
 
----
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" width="100%">
-
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codesss009&show_icons=true&theme=tokyonight&hide_border=true" width="45%">
-  <img src="https://streak-stats.demolab.com?user=codesss009&theme=tokyonight&hide_border=true" width="45%">
-</p>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**agent-kit**](https://github.com/codesss009/agent-kit) | Modular monorepo of local-first AI agents and reusable agent templates | Python |
+| [**ecr-migration**](https://github.com/codesss009/ecr-migration) | Scripted cross-account AWS ECR container image migration utility | PowerShell |
+| [**personal-website**](https://github.com/codesss009/personal-website) | Personal portfolio website | Python |
+| [**DevLib**](https://github.com/codesss009/DevLib) | Library application built for developers | TypeScript |
 
 ---
 
-## 🤝 Connect With Me
+### Technical Stack
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sarath-chennu">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://twitter.com/SarathSS009">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white">
-  </a>
-  <a href="https://medium.com/@sarath.chennu">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white">
-  </a>
-  <a href="https://leetcode.com/SarathSS009">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black">
-  </a>
-</p>
+- **Cloud & Infrastructure:** AWS · Kubernetes · Docker · Terraform · Linux · Nginx · Cloudflare
+- **Languages & Frameworks:** Python · Go · Java · FastAPI · Flask · Spring
+- **Data & Caching:** PostgreSQL · MySQL · Redis
+- **Automation:** GitHub Actions · MLOps · MCP
 
 ---
 
-## ✨ Fun Fact
+### Connect
 
-> I don’t deploy AI models — I **build the clouds** they live on.  
-> Every system I design is a bridge between **intelligence and reliability**.
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=codesss009&label=Visitors&color=0e75b6&style=flat">
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4FF,100:ff0080&height=120&section=footer&text=Thanks%20for%20Stopping%20By!%20👋&fontColor=fff&fontSize=20&fontAlignY=40"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/sarath-chennu) · [Medium](https://medium.com/@sarath.chennu) · [X / Twitter](https://twitter.com/SarathSS009) · [LeetCode](https://leetcode.com/SarathSS009)
